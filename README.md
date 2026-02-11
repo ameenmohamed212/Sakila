@@ -20,3 +20,5 @@ Customer Intelligence: Identifying top-tier customers, calculating retention-rel
 
 Inventory & Content Strategy: Ranking films by popularity, identifying never-rented inventory, and analyzing category-wise contributions.
 
+## 📂 File Structure
+* `sakila.sql`: The primary script containing all queries, procedures, and views.
